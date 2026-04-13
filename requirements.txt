@@ -14,7 +14,7 @@ msgpack-python==0.5.6
 pynlp==0.4.2
 
 # Test
-pytest==5.3.2
+pytest==9.0.3
 pycodestyle==2.5.0
 elasticsearch==7.1.0
 pysolr==3.8.1
